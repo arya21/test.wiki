@@ -10,7 +10,7 @@ Age group 25-45 with simple legal needs. Example - Diana is a working mother wit
 Diana has heard of this new platform called esqry. She decides to try it out. She goes to the appstore and downloads the app. When she launches the app, the following steps happen:
 
 **1. Launch - 1 screen**
---The launch screen provides following options for users 
+---The launch screen provides following options for users 
 Login -  on login, user goes to home screen
 Register - goes to registration screen
 “I need an urgent consult” - goes to “premium” screen
